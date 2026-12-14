@@ -12,6 +12,10 @@ Mål: du bygger själv en komplett prototyp som uppfyller de publicerade G-krave
 
 Repot är privat under arbetet. När du gör det publikt i steg 14 blir även instruktionerna synliga.
 
+## Färdiga övningsvärden
+
+Varje steg innehåller färdiga texter eller testvärden att kopiera. I [steg 3](steg/03-kursdata.md) finns alla startkurser, kunder och bokningar. Använd samma värden genom uppgiften, så kan du fokusera på att lära dig koden. Värdena är vanliga texter, tal och ja/nej-uppgifter. Du skriver själv JavaScript-strukturen.
+
 ## Veckoplan
 
 Klicka på varje steg för instruktioner. Bocka av det när du klarat testet längst ner i steget. Skriv koden i westcoast-education och behåll guiden här.
