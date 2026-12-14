@@ -1,5 +1,7 @@
 # Westcoast Education
 
+[Veckoplan och alla 15 steg](instruktioner/README.md) · [Slutkontroll](instruktioner/SLUTKONTROLL.md)
+
 Kursprojekt i JavaScript. Målet är en prototyp där besökare kan hitta och boka kurser och administratörer kan hantera kurser och se deltagare.
 
 ## Kör lokalt
