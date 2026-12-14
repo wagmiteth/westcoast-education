@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="JavaScript från grunden" viewBox="0 0 360 176">
+  <rect width="360" height="176" fill="#a7dcd5" />
+  <circle cx="181" cy="90" r="75" fill="white" opacity=".32" />
+  <g stroke="#133449" stroke-width="3" stroke-linejoin="round" fill="none">
+    <path d="M62 50h20m-10-10v20m206 61h18m-9-9v18M52 121l14-6m230-66-12 9" />
+    <g transform="rotate(-5 180 90)">
+      <rect x="114" y="40" width="145" height="106" rx="8" fill="#133449" />
+      <rect x="106" y="32" width="145" height="106" rx="8" fill="#fffdf5" />
+      <path d="M106 54h145" />
+      <path stroke-linecap="round" stroke-width="5" d="M118 43h.1m9 0h.1m9 0h.1" />
+      <text x="179" y="111" text-anchor="middle" stroke="none" fill="#133449" font-family="monospace" font-size="46" font-weight="bold">&lt;/&gt;</text>
+    </g>
+    <circle cx="253" cy="41" r="15" fill="#f8c64e" />
+    <path d="M246 41h14m-7-7v14" />
+  </g>
+</svg>
