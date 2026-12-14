@@ -1,0 +1,32 @@
+body {
+  margin: 0;
+  color: #162e40;
+  background: #f7fafb;
+  font: 1.1rem/1.6 system-ui, sans-serif;
+}
+
+header {
+  background: #133449;
+  color: white;
+}
+
+nav, main {
+  max-width: 68rem;
+  margin: auto;
+  padding: 1rem 5%;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.5rem;
+}
+
+nav a {
+  color: inherit;
+}
+
+nav a[aria-current="page"] {
+  text-decoration-thickness: 3px;
+  text-underline-offset: 0.35rem;
+}
