@@ -1,31 +1,31 @@
-# Visa course cards från arrayen
+# Visa course cards från array
 
 Gör en punkt i taget. Skriv JavaScript själv. HTML och CSS är förberedda. [HTML-karta och engelska kodtermer](../HTML-KARTA.md).
 
-1. Öppna `kurser.html`. Där finns redan en `div` med id `course-list`. Det är din container, HTML-elementet där alla course cards ska hamna.
-2. Använd `document.querySelector()` för att hitta containern. En selector beskriver vilket element du söker. `#course-list` betyder elementet med detta id. Spara resultatet i en variabel.
-3. Kontrollera att containern finns innan du använder den, eftersom samma JavaScript-fil laddas på alla sidor.
-4. Loopa över kursarrayen och skapa ett card per kurs med `document.createElement()`. Använd ett `article` med class `course-card`, ett `img`, en `h2` och en `a`. CSS för card finns redan.
-5. Fyll heading med `textContent`, bilden med `src` och `alt`, och link med `href`. Lägg ihop elementen med `appendChild()` och lägg card i containern.
-6. Låt varje link peka på kursens eget id, till exempel `kurs.html?id=1`. Ändra en titel i arrayen och kontrollera resultatet efter reload.
+1. Öppna `kurser.html`. Där finns redan en `div` med id `course-list`. Det är din container, HTML-element där alla course cards ska hamna.
+2. Använd `document.querySelector()` för att hitta container. En selector beskriver vilket element du söker. `#course-list` betyder element med detta id. Spara resultatet i en variable.
+3. Kontrollera att container finns innan du använder den, eftersom samma JavaScript-fil laddas på alla sidor.
+4. Loopa över course array och skapa ett card per kurs med `document.createElement()`. Använd ett `article` med class `course-card`, ett `img`, en `h2` och en `a`. CSS för card finns redan.
+5. Fyll heading med `textContent`, bilden med `src` och `alt`, och link med `href`. Lägg ihop elements med `appendChild()` och lägg card i container.
+6. Låt varje link peka på kursens eget id, till exempel `kurs.html?id=1`. Ändra en titel i array och kontrollera resultatet efter reload.
 
 ### Din första lilla uppgift
 
-Hitta bara containern och visa det hämtade elementet med `console.log()`. Skriv inte hela card-loopen ännu.
+Hitta bara container och visa det hämtade element med `console.log()`. Skriv inte hela card-loopen ännu.
 
 | Del | Exakt namn | Vad du gör med JavaScript |
 | --- | --- | --- |
 | Container | `#course-list` | Lägg in ett card per kurs |
-| Message | `#course-list-message` | Visa text om arrayen är tom |
+| Message | `#course-list-message` | Visa text om array är tom |
 | Card class | `course-card` | Sätt denna class på varje nytt `article` |
 
-HTML, CSS och containern är klara. Du skriver JavaScript som skapar kursinnehållet.
+HTML, CSS och container är klara. Du skriver JavaScript som skapar kursinnehållet.
 
 ## Färdiga övningsvärden
 
 Alla uppgifter nedan är påhittade. Kopiera de värden du behöver. Skriv själv JavaScript-strukturen som använder dem. Det här är övningsdata, inga extra G-krav.
 
-### Kurskortens innehåll
+### Course cards innehåll
 
 | Kurs-id | Titel | Bildsökväg |
 | --- | --- | --- |
@@ -33,7 +33,7 @@ Alla uppgifter nedan är påhittade. Kopiera de värden du behöver. Skriv själ
 | `2` | `UX-design i praktiken` | `images/ux-design.svg` |
 | `3` | `Databaser med SQL` | `images/sql.svg` |
 
-Text på länken:
+Text på link:
 ```text
 Visa kurs
 ```
@@ -56,6 +56,6 @@ JavaScript för nybörjare
 
 ## Klar när
 
-- [ ] Kurskorten kommer från JavaScript-arrayen. Alla detaljlänkar har rätt id.
+- [ ] Course cards kommer från JavaScript-array. Alla detail links har rätt id.
 
 Markera steget i huvudfilen först när kontrollen fungerar.

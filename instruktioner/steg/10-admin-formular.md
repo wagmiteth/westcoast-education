@@ -2,12 +2,12 @@
 
 Gör en punkt i taget. Skriv JavaScript själv. HTML och CSS är förberedda. [HTML-karta och engelska kodtermer](../HTML-KARTA.md).
 
-1. Hitta den färdiga formen `#course-form` på `admin.html`. Lyssna på `submit` och stoppa standardinskickningen med `preventDefault()`.
+1. Hitta den färdiga form `#course-form` på `admin.html`. Koppla en event listener till `submit` och stoppa default behavior för submit med `preventDefault()`.
 2. Läs inputs och select i tabellen nedan med `value`. Läs checkbox-värden med `checked`, som ger en boolean.
 3. Kontrollera tomma värden, positiva heltal för dagar och pris minst noll. Input med `type="number"` ger ändå text via `value`, så omvandla till tal.
-4. Skapa ett course object med unikt id och lägg till det i din kursarray. Använd samma property-namn som dina befintliga kurser.
+4. Skapa ett course object med unikt id och lägg till det i din course array. Använd samma property-namn som dina befintliga kurser.
 5. Tolka select-värdet `both` som både Klassrum och Distans. De andra värdena är `Klassrum` och `Distans`.
-6. Ge kursen standardbilden `images/html-css.svg` och bildbeskrivningen `Illustration av HTML och CSS`. HTML och CSS för formen är färdiga, ingen bilduppladdning behövs.
+6. Ge kursen standardbilden `images/html-css.svg` och bildbeskrivningen `Illustration av HTML och CSS`. HTML och CSS för form är färdiga, ingen bilduppladdning behövs.
 7. Spara data om du använder lagring. Visa bekräftelse eller fel i `#admin-course-message`. Uppdatera även course select från steg 11 när den delen är byggd.
 
 | Input, select eller checkbox | Id |
@@ -25,7 +25,7 @@ Gör en punkt i taget. Skriv JavaScript själv. HTML och CSS är förberedda. [H
 
 Alla uppgifter nedan är påhittade. Kopiera de värden du behöver. Skriv själv JavaScript-strukturen som använder dem. Det här är övningsdata, inga extra G-krav.
 
-### Två kurser att lägga till via formuläret
+### Två kurser att lägga till via form
 
 | Uppgift | Ny kurs 1 | Ny kurs 2 |
 | --- | --- | --- |

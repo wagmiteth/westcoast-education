@@ -17,15 +17,15 @@ Testa först. Markera sedan.
 ## Administration
 
 - [ ] Nya kurser skapas med titel, nummer, dagar och kostnad.
-- [ ] Nya kurser läggs till i arrayen och går att boka med datum och studieform.
+- [ ] Nya kurser läggs till i array och går att boka med datum och studieform.
 - [ ] Bokade kunder kan listas per kurs, även när listan är tom.
 
 ## Teknik och användning
 
-- [ ] Vanilla JavaScript används och data finns i arrayer.
+- [ ] Vanilla JavaScript används och data finns i arrays.
 - [ ] Mobil och stor skärm fungerar.
 - [ ] Chrome och Safari fungerar.
-- [ ] Navigering och sidbyten fungerar utan konsolfel.
+- [ ] Navigering och sidbyten fungerar utan errors i Console.
 - [ ] Jag kan förklara min JavaScript-kod och har skrivit den själv.
 
 ## Leverans

@@ -28,7 +28,7 @@ Klicka på varje steg för instruktioner. Bocka av det när du klarat testet lä
 
 ### Måndag 14 december
 
-Läs kraven och testa de färdiga sidmallarna med Live Server. Skapa sedan tre påhittade kurser i js/app.js. Börja med en kurs och kontrollera den i konsolen innan du lägger till fler. Koppla en testkund till en kurs via en bokning.
+Läs kraven och testa de färdiga sidmallarna med Live Server. Skapa sedan tre påhittade kurser i js/app.js. Börja med en kurs och kontrollera den i Console innan du lägger till fler. Koppla en testkund till en kurs via en bokning.
 
 - [ ] [Avgränsa arbetet](steg/01-las-kraven.md)
 - [ ] [Skapa sidornas grund](steg/02-skapa-sidor.md)
@@ -36,9 +36,9 @@ Läs kraven och testa de färdiga sidmallarna med Live Server. Skapa sedan tre p
 
 ### Tisdag 15 december
 
-Visa ett kort per kurs och ett urval på startsidan. Klicka på två olika kurser och kontrollera att rätt bild, datum och studieform visas för varje kurs.
+Visa ett course card per kurs och ett urval på startsidan. Klicka på två olika kurser och kontrollera att rätt bild, datum och studieform visas för varje kurs.
 
-- [ ] [Visa kurser från arrayen](steg/04-kursoversikt.md)
+- [ ] [Visa kurser från array](steg/04-kursoversikt.md)
 - [ ] [Visa aktuella och populära kurser](steg/05-populara.md)
 - [ ] [Visa en kurs i taget](steg/06-detaljer.md)
 

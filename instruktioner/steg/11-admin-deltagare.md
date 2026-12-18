@@ -2,11 +2,11 @@
 
 Gör en punkt i taget. Skriv JavaScript själv. HTML och CSS är förberedda. [HTML-karta och engelska kodtermer](../HTML-KARTA.md).
 
-1. Hitta select `#admin-course-select` på `admin.html`. Select är HTML-elementet där användaren väljer ett alternativ.
+1. Hitta select `#admin-course-select` på `admin.html`. Select är HTML-element där användaren väljer ett alternativ.
 2. Skapa ett `option` per kurs med JavaScript. Använd kurs-id som `value` och kursens titel som synlig text. Behåll det första tomma alternativet som redan finns.
-3. Lyssna på selects `change`-event. Det körs när användaren byter alternativ. Läs vald kurs med `value` och jämför id med rätt datatyp.
+3. Koppla en event listener till selects `change`-event. Det körs när användaren byter alternativ. Läs vald kurs med `value` och jämför id med rätt data type.
 4. Filtrera bokningarna på kurs-id och hitta motsvarande kunder.
-5. Töm containern `#attendee-list` inför varje ny visning. Den är en färdig `ul`. Skapa ett `li` per kund med JavaScript och visa namn och kontaktuppgifter med `textContent`.
+5. Töm container `#attendee-list` inför varje ny visning. Den är en färdig `ul`. Skapa ett `li` per kund med JavaScript och visa namn och kontaktuppgifter med `textContent`.
 6. Använd `#attendee-message` när inget är valt eller när kursen saknar bokningar.
 7. Kontrollera både startdata och de bokningar du själv skapat.
 

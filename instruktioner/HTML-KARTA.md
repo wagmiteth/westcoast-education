@@ -28,6 +28,11 @@ Sidornas synliga texter är på svenska. Kodtermer och HTML-id:n är på engelsk
 | message | En textyta för resultat eller fel |
 | confirmation | Bekräftelsen som visas efter en giltig bokning |
 | event | Något som händer, exempelvis `submit` eller `change` |
+| event listener | En koppling som lyssnar efter ett event på ett element, skapad med `addEventListener()` |
+| variable | Ett namn som håller ett värde, deklarerat med exempelvis `const` eller `let` |
+| data type | Sorten av värde, exempelvis string, number eller boolean |
+| reload | Att ladda om sidan i webbläsaren |
+| default behavior | Det webbläsaren normalt gör, till exempel skickar ett form vid submit. `preventDefault()` stoppar det |
 | handler | Funktionen som körs när ett event inträffar |
 | array | En lista med värden, exempelvis dina course objects |
 | object | Flera namngivna uppgifter om en sak, exempelvis en kurs |

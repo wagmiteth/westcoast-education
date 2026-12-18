@@ -3,7 +3,7 @@
 Gör en punkt i taget. Skriv JavaScript själv. HTML och CSS är förberedda. [HTML-karta och engelska kodtermer](../HTML-KARTA.md).
 
 1. Läs kursens id ur sidans URL på `kurs.html`. `id` efter frågetecknet är en query parameter, en uppgift i webbadressen.
-2. Hitta rätt course object med `find()`. Id från URL är text, så jämför med rätt datatyp i din array.
+2. Hitta rätt course object med `find()`. Id från URL är text, så jämför med rätt data type i din array.
 3. Fyll de färdiga elements i tabellen nedan. Du behöver inte skapa själva detaljlayouten.
 4. Visa `#course-details` genom att ändra dess `hidden`-property till `false` när en giltig kurs hittats.
 5. Sätt `href` på `#book-course-link` till kontosidan med kursens id och visa link genom att ändra dess `hidden`-property till `false`.
@@ -59,6 +59,6 @@ Exempel på nästa adress för kurs 1: `konto.html?id=1`.
 
 ## Klar när
 
-- [ ] Prova varje kurs, omladdning och ett påhittat id. Alla obligatoriska uppgifter syns.
+- [ ] Prova varje kurs, reload och ett påhittat id. Alla obligatoriska uppgifter syns.
 
 Markera steget i huvudfilen först när kontrollen fungerar.

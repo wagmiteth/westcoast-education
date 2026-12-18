@@ -3,9 +3,9 @@
 Gör en punkt i taget. Skriv JavaScript själv. HTML och CSS är förberedda. [HTML-karta och engelska kodtermer](../HTML-KARTA.md).
 
 1. Fortsätt i samma submit-handler för `#booking-form` som i steg 8. En handler är funktionen som körs när ett event inträffar. Skapa inte en andra handler som bokar samma kurs en gång till.
-2. Skapa eller uppdatera kundens object från den giltiga formen. Skapa en bokning som kopplar kund-id till rätt kurs-id och studieform.
+2. Skapa eller uppdatera kundens object från den giltiga form. Skapa en bokning som kopplar kund-id till rätt kurs-id och studieform.
 3. Fyll `#confirmation-name`, `#confirmation-course`, `#confirmation-date` och `#confirmation-study-mode` med den faktiska bokningens värden.
-4. Visa containern `#booking-confirmation` genom att sätta dess `hidden`-property till `false`. Visa också ett kort message i `#booking-message`. Stäng av `#booking-submit` efter lyckad bokning för att undvika oavsiktlig dubbelbokning med samma button.
+4. Visa container `#booking-confirmation` genom att sätta dess `hidden`-property till `false`. Visa också ett kort message i `#booking-message`. Stäng av `#booking-submit` efter lyckad bokning för att undvika oavsiktlig dubbelbokning med samma button.
 5. Gör data tillgänglig på administrationssidan. `localStorage` lagrar data i webbläsaren mellan sidbyten. `JSON` kan omvandla arrays till text och tillbaka.
 6. Om du använder lagring: läs befintlig data före startdata och spara efter ändringar.
 
@@ -17,7 +17,7 @@ Alla uppgifter nedan är påhittade. Kopiera de värden du behöver. Skriv själ
 
 ### Två nya testbokningar
 
-Startbokningarna från steg 3 finns redan. Använd dessa andra kunder när du testar formuläret, så går det att skilja nya bokningar från startdata.
+Startbokningarna från steg 3 finns redan. Använd dessa andra kunder när du testar form, så går det att skilja nya bokningar från startdata.
 
 | Uppgift | Ny kund 1 | Ny kund 2 |
 | --- | --- | --- |
