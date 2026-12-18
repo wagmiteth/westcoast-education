@@ -1,11 +1,13 @@
 # Skapa din kursdata
 
-Gör en punkt i taget. Skriv JavaScript själv.
+Gör en punkt i taget. Skriv JavaScript själv. HTML och CSS är förberedda. [HTML-karta och engelska kodtermer](../HTML-KARTA.md).
 
-1. Skapa en JavaScript-array med minst tre påhittade kurser. Tre är en träningsrekommendation, inget officiellt minimum.
-2. Ge varje kurs stabilt id, titel, kursnummer, antal dagar, pris, datum, bildsökväg, bildbeskrivning och uppgift om klassrum/distans.
-3. Lägg till en markering för populär och aktuell som du själv kan välja.
-4. Skapa en separat array med påhittade kunder och en med bokningar som kopplar kund-id till kurs-id.
+1. Skapa en array med tre påhittade kurser. En array är en lista. Tre kurser är en träningsrekommendation, inget officiellt minimum.
+2. Varje kurs blir ett object, en samling uppgifter om en kurs. Uppgifterna kallas properties. Använd id, titel, kursnummer, antal dagar, pris, datum, bildsökväg, bildbeskrivning och klassrum/distans.
+3. Lägg till properties för populär och aktuell med boolean-värden, alltså `true` eller `false` utan citattecken.
+4. Skapa en separat array med kunder och en med bokningar som kopplar kund-id till kurs-id.
+
+Du behöver inte byta namn på properties som du redan har skrivit på svenska. HTML-elementens engelska id är separata namn. Din kod kopplar ihop dem senare.
 
 ## Färdiga övningsvärden
 
@@ -13,7 +15,7 @@ Alla uppgifter nedan är påhittade. Kopiera de värden du behöver. Skriv själ
 
 ### Börja med en kurs
 
-En array är en lista. Ett objekt samlar flera uppgifter om en sak. Varje kurs ska därför bli ett objekt i kurslistan.
+En array är en lista. Ett object samlar flera uppgifter om en sak. Varje kurs ska därför bli ett object i kurslistan.
 
 Börja med titel och id för kurs 1. Lägg till resten en uppgift i taget. Använd sedan samma uppgifter för kurs 2 och 3.
 
@@ -39,11 +41,11 @@ Börja med titel och id för kurs 1. Lägg till resten en uppgift i taget. Anvä
 - Id, antal dagar och pris är tal. Skriv dem utan citattecken. Priset skrivs utan mellanslag eller kr.
 - Titel, kursnummer, datum, bildsökväg och bildbeskrivning är text. Text behöver citattecken i JavaScript.
 - Mobilnummer är också text, så att nollan i början finns kvar.
-- `true` betyder ja och `false` betyder nej. De är booleska värden och skrivs utan citattecken.
-- För studieform kan du använda två egenskaper: `klassrum` och `distans`. En kurs kan då erbjuda båda.
+- `true` betyder ja och `false` betyder nej. De är boolean-värden och skrivs utan citattecken.
+- För studieform kan du använda två properties: `klassrum` och `distans`. En kurs kan då erbjuda båda.
 - Ett stabilt id behåller sitt värde även om kursens titel ändras.
 
-Tabellens radnamn beskriver uppgifterna. Du väljer egenskapsnamnen i din kod. Använd samma namn för alla kursobjekt.
+Tabellens radnamn beskriver uppgifterna. Du väljer property-namn i din kod. Använd samma namn för alla course objects. Ett namn utan citattecken får inte innehålla bindestreck, använd exempelvis `epost` i stället för `e-post`.
 
 ### Kunder till punkt 4
 
@@ -68,6 +70,6 @@ Förväntat resultat: Alex är bokad på JavaScript, Kim på UX-design. SQL-kurs
 
 ## Klar när
 
-- [ ] Du kan hitta en bestämd kurs och dess bokade kunder i konsolen. Använd inga verkliga personuppgifter.
+- [ ] Du kan hitta en bestämd kurs och dess bokade kunder i Console. Använd inga verkliga personuppgifter.
 
 Markera steget i huvudfilen först när kontrollen fungerar.

@@ -1,6 +1,6 @@
 # Lämna in och verifiera
 
-Gör en punkt i taget. Skriv JavaScript själv.
+Gör en punkt i taget. Skriv JavaScript själv. HTML och CSS är förberedda. [HTML-karta och engelska kodtermer](../HTML-KARTA.md).
 
 1. Öppna inlämningssidan som länkas i KRAV-OCH-KALLOR.md.
 2. Bifoga zipfilen och skriv länken till det publika GitHub-repot.

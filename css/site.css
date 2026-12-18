@@ -1,32 +1,55 @@
-body {
-  margin: 0;
-  color: #162e40;
-  background: #f7fafb;
-  font: 1.1rem/1.6 system-ui, sans-serif;
-}
-
-header {
-  background: #133449;
-  color: white;
-}
-
-nav, main {
-  max-width: 68rem;
-  margin: auto;
-  padding: 1rem 5%;
-}
-
-nav {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.75rem 1.5rem;
-}
-
-nav a {
-  color: inherit;
-}
-
-nav a[aria-current="page"] {
-  text-decoration-thickness: 3px;
-  text-underline-offset: 0.35rem;
-}
+* { box-sizing: border-box; }
+:root { color-scheme: light; }
+body { margin: 0; color: #162e40; background: #f7fafb; font: 1.1rem/1.6 system-ui, sans-serif; }
+[hidden] { display: none !important; }
+header { background: #133449; color: white; }
+nav, main { max-width: 72rem; margin: auto; padding: 1rem 5%; }
+main { min-height: 75vh; padding-bottom: 4rem; }
+nav { display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; }
+nav a { color: inherit; }
+nav a[aria-current="page"] { text-decoration-thickness: 3px; text-underline-offset: .35rem; }
+a { color: #175b76; text-underline-offset: .2rem; }
+a, p, h1, h2, h3, dd, li { overflow-wrap: anywhere; }
+h1 { font-size: clamp(2rem, 5vw, 3.2rem); line-height: 1.15; }
+h2 { font-size: 1.5rem; line-height: 1.3; }
+h3 { font-size: 1.25rem; line-height: 1.4; }
+section { margin-block: 2rem; }
+.hero { padding-block: 1.5rem 2rem; max-width: 48rem; }
+.eyebrow { color: #28675d; font-size: .85rem; font-weight: 700; letter-spacing: .08em; }
+.button, button { display: inline-block; border: 0; border-radius: .4rem; background: #133449; color: white; font: inherit; font-weight: 600; padding: .7rem 1.15rem; text-decoration: none; cursor: pointer; }
+button:hover, .button:hover { background: #24566f; }
+button:disabled { cursor: not-allowed; opacity: .6; }
+:focus-visible { outline: 3px solid #b05b00; outline-offset: 4px; }
+.skip-link { position: absolute; top: .5rem; left: .5rem; padding: .7rem; background: white; z-index: 10; transform: translateY(-200%); }
+.skip-link:focus { transform: translateY(0); }
+.course-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); gap: 1.5rem; }
+.course-card, .panel { min-width: 0; background: white; border: 1px solid #d5e0e5; border-radius: .75rem; overflow: hidden; }
+.course-card { padding: 1.25rem; }
+.course-card img, .course-image { width: 100%; height: auto; display: block; border-radius: .5rem; }
+.course-card img { aspect-ratio: 360 / 176; object-fit: cover; }
+.course-card h2, .course-card h3 { margin-bottom: .5rem; }
+.course-card p { margin-block: .5rem; }
+.panel { padding: 1.5rem; margin-block: 0; }
+.panel h2 { margin-top: 0; }
+.detail-layout, .form-layout { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; align-items: start; }
+label { display: block; font-size: 1rem; font-weight: 600; margin-bottom: .35rem; }
+input, select, textarea { display: block; width: 100%; min-width: 0; border: 1px solid #8da7b4; border-radius: .35rem; padding: .65rem .75rem; font: inherit; color: inherit; background: white; margin-bottom: 1.1rem; }
+input[type="checkbox"] { display: inline-block; width: 1.1rem; height: 1.1rem; margin: 0 .4rem 0 0; }
+fieldset { min-width: 0; border: 0; padding: 0; margin: 0; }
+legend { font-size: .95rem; margin-bottom: .75rem; }
+fieldset:disabled { opacity: .65; }
+.checkbox-group { margin-block: .5rem 1rem; }
+.checkbox-group label { font-weight: 400; }
+.course-facts { margin: 1rem 0 1.5rem; }
+.course-facts div { margin-bottom: 1rem; }
+dt { font-size: .9rem; color: #526875; }
+dd { margin: 0; font-weight: 600; }
+.message { white-space: pre-line; }
+.message:empty { display: none; }
+.demo-note { background: #e7f2ef; border-left: 4px solid #28675d; padding: .8rem 1rem; }
+.hint { color: #526875; font-size: .9rem; }
+.attendee-list { padding-left: 1.3rem; }
+.attendee-list li { padding-block: .75rem; border-bottom: 1px solid #d5e0e5; }
+.confirmation { margin-top: 2rem; border-color: #28675d; }
+#continue-booking-link { margin-top: 1.5rem; }
+@media (max-width: 700px) { .detail-layout, .form-layout { grid-template-columns: 1fr; } .panel { padding: 1.1rem; } nav { gap: .65rem 1rem; } }

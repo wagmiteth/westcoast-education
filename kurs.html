@@ -8,6 +8,7 @@
     <script src="js/app.js" defer></script>
   </head>
   <body>
+    <a class="skip-link" href="#main-content">Hoppa till innehållet</a>
     <header>
       <nav aria-label="Huvudmeny">
         <a href="index.html">Start</a>
@@ -16,8 +17,26 @@
         <a href="admin.html">Administration</a>
       </nav>
     </header>
-    <main>
-      <h1>Kursdetaljer</h1>
+    <main id="main-content">
+      <a class="back-link" href="kurser.html">Till alla kurser</a>
+      <h1 id="course-title">Kursdetaljer</h1>
+      <p id="course-message" class="message" role="status"></p>
+      <!-- Show this section only after JavaScript has found a valid course. -->
+      <section id="course-details" class="detail-layout" aria-label="Kursinformation" hidden>
+        <img id="course-image" class="course-image" src="images/html-css.svg" alt="">
+        <div class="panel">
+          <h2>Om kursen</h2>
+          <dl class="course-facts">
+            <div><dt>Kursnummer</dt><dd id="course-number"></dd></div>
+            <div><dt>Antal dagar</dt><dd id="course-days"></dd></div>
+            <div><dt>Kostnad</dt><dd id="course-price"></dd></div>
+            <div><dt>Kursstart</dt><dd id="course-date"></dd></div>
+            <div><dt>Studieform</dt><dd id="course-study-mode"></dd></div>
+          </dl>
+          <!-- JavaScript sets href with the selected course id, then shows the link. -->
+          <a id="book-course-link" class="button" href="konto.html" hidden>Boka kursen</a>
+        </div>
+      </section>
     </main>
   </body>
 </html>

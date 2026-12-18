@@ -2,6 +2,12 @@
 
 Mål: du bygger själv en komplett prototyp som uppfyller de publicerade G-kraven. Läraren bedömer resultatet; checklistan är ingen garanti för betyg.
 
+## Ditt ansvar: JavaScript
+
+Alla sex HTML-sidor och gemensam CSS är förberedda. Forms, inputs, containers, labels och buttons finns redan. Du skriver JavaScript som läser data, skapar upprepade course cards och kopplar events till rätt element.
+
+Instruktionerna använder engelska kodtermer med svenska förklaringar. [HTML-kartan](HTML-KARTA.md) visar exakt vilka ids som finns på varje sida. Du behöver inte byta namn på dina befintliga svenska JavaScript-properties.
+
 ## Börja här
 
 1. Öppna hela mappen `westcoast-education` i VS Code med **File → Open Folder**.

@@ -1,11 +1,26 @@
 # Visa en kurs i taget
 
-Gör en punkt i taget. Skriv JavaScript själv.
+Gör en punkt i taget. Skriv JavaScript själv. HTML och CSS är förberedda. [HTML-karta och engelska kodtermer](../HTML-KARTA.md).
 
-1. Läs id från adressen på kurs.html.
-2. Hitta kursen med find och hantera okänt eller saknat id.
-3. Visa titel, kursnummer, dagar, klassrum/distans, bild och planerat datum.
-4. Lägg till en bokningslänk till konto.html som behåller kurs-id.
+1. Läs kursens id ur sidans URL på `kurs.html`. `id` efter frågetecknet är en query parameter, en uppgift i webbadressen.
+2. Hitta rätt course object med `find()`. Id från URL är text, så jämför med rätt datatyp i din array.
+3. Fyll de färdiga elements i tabellen nedan. Du behöver inte skapa själva detaljlayouten.
+4. Visa `#course-details` genom att ändra dess `hidden`-property till `false` när en giltig kurs hittats.
+5. Sätt `href` på `#book-course-link` till kontosidan med kursens id och visa link genom att ändra dess `hidden`-property till `false`.
+6. Vid okänt eller saknat id: visa text i `#course-message` och låt details och booking-link förbli dolda.
+
+| Element | Id | Innehåll eller property |
+| --- | --- | --- |
+| Heading | `#course-title` | Kursens titel via `textContent` |
+| Image | `#course-image` | Bildsökväg via `src`, bildbeskrivning via `alt` |
+| Text | `#course-number` | Kursnummer |
+| Text | `#course-days` | Antal dagar |
+| Text | `#course-price` | Pris |
+| Text | `#course-date` | Datum |
+| Text | `#course-study-mode` | Tillgänglig studieform eller båda |
+| Container | `#course-details` | Visa först när kursen finns |
+| Link | `#book-course-link` | Rätt `href` och synlighet |
+| Message | `#course-message` | Text vid saknad kurs |
 
 ## Färdiga övningsvärden
 
@@ -38,7 +53,7 @@ Meddelande för saknad kurs:
 Kursen hittades inte. Välj en kurs i kursöversikten.
 ```
 
-Om du använder frågeparametern `id`, prova `kurs.html?id=1`, `kurs.html?id=2`, `kurs.html?id=3`, `kurs.html?id=999` och `kurs.html` utan id. De två sista ska visa ett begripligt meddelande.
+Om du använder query parameter `id`, prova `kurs.html?id=1`, `kurs.html?id=2`, `kurs.html?id=3`, `kurs.html?id=999` och `kurs.html` utan id. De två sista ska visa ett begripligt meddelande.
 
 Exempel på nästa adress för kurs 1: `konto.html?id=1`.
 

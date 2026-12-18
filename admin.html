@@ -8,6 +8,7 @@
     <script src="js/app.js" defer></script>
   </head>
   <body>
+    <a class="skip-link" href="#main-content">Hoppa till innehållet</a>
     <header>
       <nav aria-label="Huvudmeny">
         <a href="index.html">Start</a>
@@ -16,8 +17,52 @@
         <a href="admin.html" aria-current="page">Administration</a>
       </nav>
     </header>
-    <main>
-      <h1>Administration</h1>
+    <main id="main-content">
+      <p class="eyebrow">Administration · Demo</p>
+      <h1>Kurser och deltagare</h1>
+      <p>Lägg till nya kurser och se vilka demokunder som har bokat dem.</p>
+      <div class="form-layout">
+        <section class="panel" aria-labelledby="admin-course-heading">
+          <h2 id="admin-course-heading">Lägg till kurs</h2>
+          <form id="course-form">
+            <label for="admin-title">Kurstitel</label>
+            <input id="admin-title" name="title" type="text" required>
+            <label for="admin-number">Kursnummer</label>
+            <input id="admin-number" name="courseNumber" type="text" required>
+            <label for="admin-days">Antal dagar</label>
+            <input id="admin-days" name="days" type="number" min="1" step="1" required>
+            <label for="admin-price">Kostnad (kr)</label>
+            <input id="admin-price" name="price" type="number" min="0" step="0.01" required>
+            <label for="admin-date">Kursdatum</label>
+            <input id="admin-date" name="date" type="date" required>
+            <label for="admin-study-mode">Studieform</label>
+            <select id="admin-study-mode" name="studyMode" required>
+              <option value="">Välj studieform</option>
+              <option value="Klassrum">Klassrum</option>
+              <option value="Distans">Distans</option>
+              <option value="both">Klassrum och distans</option>
+            </select>
+            <fieldset class="checkbox-group">
+              <legend>Visa kursen på startsidan</legend>
+              <label><input id="admin-popular" name="popular" type="checkbox"> Populär kurs</label>
+              <label><input id="admin-current" name="current" type="checkbox" checked> Aktuell kurs</label>
+            </fieldset>
+            <p class="hint">Nya kurser får en standardbild.</p>
+            <button type="submit">Lägg till kurs</button>
+          </form>
+          <p id="admin-course-message" class="message" role="status"></p>
+        </section>
+        <section class="panel" aria-labelledby="attendees-heading">
+          <h2 id="attendees-heading">Bokade deltagare</h2>
+          <label for="admin-course-select">Välj kurs</label>
+          <select id="admin-course-select" name="courseId">
+            <option value="">Välj en kurs</option>
+          </select>
+          <p id="attendee-message" class="message" role="status"></p>
+          <!-- JavaScript adds one li element per booked customer. -->
+          <ul id="attendee-list" class="attendee-list"></ul>
+        </section>
+      </div>
     </main>
   </body>
 </html>

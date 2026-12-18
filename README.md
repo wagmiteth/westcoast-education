@@ -10,4 +10,6 @@ Kursprojekt i JavaScript. Målet är en prototyp där besökare kan hitta och bo
 
 ## Projektstatus
 
-Sidmallar och grundläggande navigation finns på plats. JavaScript-funktionerna återstår.
+HTML och CSS är förberedda för kurslistor, kursdetaljer, demokonto, bokning och administration. JavaScript-funktionerna byggs som övningsuppgift. Containers fylls och forms aktiveras av JavaScript.
+
+[HTML-karta och kodtermer](instruktioner/HTML-KARTA.md) beskriver varje element och dess id.

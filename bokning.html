@@ -8,6 +8,7 @@
     <script src="js/app.js" defer></script>
   </head>
   <body>
+    <a class="skip-link" href="#main-content">Hoppa till innehållet</a>
     <header>
       <nav aria-label="Huvudmeny">
         <a href="index.html">Start</a>
@@ -16,8 +17,56 @@
         <a href="admin.html">Administration</a>
       </nav>
     </header>
-    <main>
+    <main id="main-content">
       <h1>Boka kurs</h1>
+      <p class="demo-note">Demobokning med påhittade uppgifter. Ingen betalning eller mejlutskick sker.</p>
+      <p id="booking-message" class="message" role="status"></p>
+      <div class="detail-layout">
+        <section class="panel" aria-labelledby="booking-heading">
+          <h2 id="booking-heading">Dina uppgifter</h2>
+          <form id="booking-form">
+            <!-- Enable after JavaScript has checked the course and demo login. -->
+            <fieldset id="booking-fields" disabled>
+              <legend>Kunduppgifter och studieform</legend>
+              <label for="booking-name">Kundnamn</label>
+              <input id="booking-name" name="name" type="text" autocomplete="off" required>
+              <label for="booking-address">Faktureringsadress</label>
+              <input id="booking-address" name="address" type="text" autocomplete="off" required>
+              <label for="booking-email">E-post</label>
+              <input id="booking-email" name="email" type="email" autocomplete="off" required>
+              <label for="booking-phone">Mobilnummer</label>
+              <input id="booking-phone" name="phone" type="tel" autocomplete="off" required>
+              <label for="booking-study-mode">Studieform</label>
+              <select id="booking-study-mode" name="studyMode" required>
+                <option value="">Välj studieform</option>
+                <option id="booking-classroom-option" value="Klassrum" disabled>Klassrum</option>
+                <option id="booking-remote-option" value="Distans" disabled>Distans</option>
+              </select>
+              <button id="booking-submit" type="submit">Bekräfta bokning</button>
+            </fieldset>
+          </form>
+        </section>
+        <aside class="panel" aria-labelledby="booking-summary-heading">
+          <h2 id="booking-summary-heading">Din valda kurs</h2>
+          <p id="booking-course-title">Ingen kurs vald ännu.</p>
+          <dl class="course-facts">
+            <div><dt>Kursstart</dt><dd id="booking-course-date"></dd></div>
+            <div><dt>Kostnad</dt><dd id="booking-course-price"></dd></div>
+          </dl>
+          <a href="kurser.html">Till alla kurser</a>
+        </aside>
+      </div>
+      <!-- JavaScript fills these fields and shows the confirmation after a valid booking. -->
+      <section id="booking-confirmation" class="panel confirmation" aria-labelledby="confirmation-heading" hidden>
+        <h2 id="confirmation-heading">Din demobokning är klar</h2>
+        <dl class="course-facts">
+          <div><dt>Kund</dt><dd id="confirmation-name"></dd></div>
+          <div><dt>Kurs</dt><dd id="confirmation-course"></dd></div>
+          <div><dt>Kursstart</dt><dd id="confirmation-date"></dd></div>
+          <div><dt>Studieform</dt><dd id="confirmation-study-mode"></dd></div>
+        </dl>
+        <a href="kurser.html">Utforska fler kurser</a>
+      </section>
     </main>
   </body>
 </html>

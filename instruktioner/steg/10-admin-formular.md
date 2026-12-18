@@ -1,12 +1,25 @@
 # Lägg till kurser
 
-Gör en punkt i taget. Skriv JavaScript själv.
+Gör en punkt i taget. Skriv JavaScript själv. HTML och CSS är förberedda. [HTML-karta och engelska kodtermer](../HTML-KARTA.md).
 
-1. Bygg ett formulär på admin.html för titel, kursnummer, antal dagar och kostnad.
-2. Kontrollera tomma fält, giltiga tal, positiva dagar och pris minst 0.
-3. Skapa ett kursobjekt med unikt id och lägg till det i kursarrayen.
-4. Ange också datum och studieform i formuläret eller ge dem tydliga demovärden. Då fungerar detaljsidan och bokningen även för nya kurser. Använd en standardbild. Bilduppladdning behövs inte.
-5. Visa den nya kursen och spara ändringen om du använder lagring.
+1. Hitta den färdiga formen `#course-form` på `admin.html`. Lyssna på `submit` och stoppa standardinskickningen med `preventDefault()`.
+2. Läs inputs och select i tabellen nedan med `value`. Läs checkbox-värden med `checked`, som ger en boolean.
+3. Kontrollera tomma värden, positiva heltal för dagar och pris minst noll. Input med `type="number"` ger ändå text via `value`, så omvandla till tal.
+4. Skapa ett course object med unikt id och lägg till det i din kursarray. Använd samma property-namn som dina befintliga kurser.
+5. Tolka select-värdet `both` som både Klassrum och Distans. De andra värdena är `Klassrum` och `Distans`.
+6. Ge kursen standardbilden `images/html-css.svg` och bildbeskrivningen `Illustration av HTML och CSS`. HTML och CSS för formen är färdiga, ingen bilduppladdning behövs.
+7. Spara data om du använder lagring. Visa bekräftelse eller fel i `#admin-course-message`. Uppdatera även course select från steg 11 när den delen är byggd.
+
+| Input, select eller checkbox | Id |
+| --- | --- |
+| Titel | `#admin-title` |
+| Kursnummer | `#admin-number` |
+| Dagar | `#admin-days` |
+| Pris | `#admin-price` |
+| Datum | `#admin-date` |
+| Studieform | `#admin-study-mode` |
+| Populär, checkbox | `#admin-popular` |
+| Aktuell, checkbox | `#admin-current` |
 
 ## Färdiga övningsvärden
 

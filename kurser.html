@@ -8,6 +8,7 @@
     <script src="js/app.js" defer></script>
   </head>
   <body>
+    <a class="skip-link" href="#main-content">Hoppa till innehållet</a>
     <header>
       <nav aria-label="Huvudmeny">
         <a href="index.html">Start</a>
@@ -16,8 +17,13 @@
         <a href="admin.html">Administration</a>
       </nav>
     </header>
-    <main>
+    <main id="main-content">
+      <p class="eyebrow">Hitta din nästa kurs</p>
       <h1>Alla kurser</h1>
+      <p>Välj en kurs för att läsa mer om innehåll, kursstart och studieform.</p>
+      <!-- JavaScript adds one course card per course to this container. -->
+      <div id="course-list" class="course-grid"></div>
+      <p id="course-list-message" class="message" role="status"></p>
     </main>
   </body>
 </html>

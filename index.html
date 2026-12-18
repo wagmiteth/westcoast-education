@@ -8,6 +8,7 @@
     <script src="js/app.js" defer></script>
   </head>
   <body>
+    <a class="skip-link" href="#main-content">Hoppa till innehållet</a>
     <header>
       <nav aria-label="Huvudmeny">
         <a href="index.html" aria-current="page">Start</a>
@@ -16,8 +17,25 @@
         <a href="admin.html">Administration</a>
       </nav>
     </header>
-    <main>
-      <h1>Westcoast Education</h1>
+    <main id="main-content">
+      <section class="hero">
+        <p class="eyebrow">Westcoast Education</p>
+        <h1>Ny kunskap. Nya möjligheter.</h1>
+        <p>Utforska våra kurser inom programmering, design och data. Lär dig i klassrum eller på distans.</p>
+        <a class="button" href="kurser.html">Utforska våra kurser</a>
+      </section>
+      <section aria-labelledby="popular-heading">
+        <h2 id="popular-heading">Populära kurser</h2>
+        <!-- JavaScript adds course cards to this container. -->
+        <div id="popular-courses" class="course-grid"></div>
+        <p id="popular-message" class="message" role="status"></p>
+      </section>
+      <section aria-labelledby="current-heading">
+        <h2 id="current-heading">Aktuella kurser</h2>
+        <!-- JavaScript adds course cards to this container. -->
+        <div id="current-courses" class="course-grid"></div>
+        <p id="current-message" class="message" role="status"></p>
+      </section>
     </main>
   </body>
 </html>

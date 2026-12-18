@@ -1,12 +1,12 @@
 # Testa allt tillsammans
 
-Gör en punkt i taget. Skriv JavaScript själv.
+Gör en punkt i taget. Skriv JavaScript själv. HTML och CSS är förberedda. [HTML-karta och engelska kodtermer](../HTML-KARTA.md).
 
 1. Följ SLUTKONTROLL.md och markera bara det du faktiskt testat.
-2. Testa en ny webbläsarsession utan sparad demodata.
-3. Testa fel: saknat id, tomma fält, negativt pris och en kurs utan kunder.
-4. Rätta första konsolfelet först och testa om berörda flöden.
-5. Förklara din egen JavaScript-kod högt.
+2. Testa en ny browser session utan sparad demodata.
+3. Testa fel: saknat id, tomma inputs, negativt pris och en kurs utan kunder.
+4. Öppna DevTools, webbläsarens utvecklarverktyg, och välj Console. Rätta första error först och testa sedan om berörda flöden.
+5. Förklara din egen JavaScript-kod högt. Skilj på array, object, property, element, selector och event med hjälp av [ordlistan](../HTML-KARTA.md#ordlista).
 
 ## Färdiga övningsvärden
 
@@ -37,6 +37,6 @@ Förväntat antal efter exakt denna testomgång: 5 kurser och 5 bokningar. Det f
 
 ## Klar när
 
-- [ ] Alla kravkontroller är godkända och inga fel visas i konsolen under testflödena.
+- [ ] Alla kravkontroller är godkända och inga fel visas i Console under testflödena.
 
 Markera steget i huvudfilen först när kontrollen fungerar.

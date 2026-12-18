@@ -1,12 +1,23 @@
 # Läs kundens uppgifter
 
-Gör en punkt i taget. Skriv JavaScript själv.
+Gör en punkt i taget. Skriv JavaScript själv. HTML och CSS är förberedda. [HTML-karta och engelska kodtermer](../HTML-KARTA.md).
 
-1. Visa vilken kurs som bokas.
-2. Skapa märkta fält för kundnamn, faktureringsadress, e-post och mobilnummer.
-3. Låt kunden välja klassrum eller distans bland de alternativ kursen erbjuder.
-4. Lyssna på submit, stoppa standardinskickningen och kontrollera obligatoriska fält.
-5. Visa begripligt fel vid tom eller ogiltig inmatning.
+1. Hitta vald kurs och kontrollera demoinloggningen på `bokning.html`. Vid saknat eller felaktigt kurs-id: visa ett message och lämna formen avstängd. Vid saknad inloggning: gå till kontosidan med samma kurs-id.
+2. Visa kursen i `#booking-course-title`, datum i `#booking-course-date` och pris i `#booking-course-price`.
+3. Hitta den färdiga formen `#booking-form`. Dess fieldset `#booking-fields` grupperar alla inputs. Sätt fieldsets `disabled`-property till `false` först efter kontrollerna i punkt 1.
+4. Select `#booking-study-mode` har redan options för Klassrum och Distans. Sätt `disabled` till `false` på `#booking-classroom-option` och/eller `#booking-remote-option` bara om kursen erbjuder studieformen. Otillåtna options ska vara avstängda.
+5. Lyssna på forms `submit`-event och stoppa standardinskickningen med `preventDefault()`.
+6. Läs input-värden med `value` och kontrollera dem. Visa fel i `#booking-message`. HTML har redan labels, `required` och rätt input-types.
+
+| Input eller select | Id |
+| --- | --- |
+| Kundnamn | `#booking-name` |
+| Faktureringsadress | `#booking-address` |
+| E-post | `#booking-email` |
+| Mobilnummer | `#booking-phone` |
+| Studieform | `#booking-study-mode` |
+
+Du skriver JavaScript för att läsa och kontrollera värdena. Själva formen är färdig.
 
 ## Färdiga övningsvärden
 

@@ -8,6 +8,7 @@
     <script src="js/app.js" defer></script>
   </head>
   <body>
+    <a class="skip-link" href="#main-content">Hoppa till innehållet</a>
     <header>
       <nav aria-label="Huvudmeny">
         <a href="index.html">Start</a>
@@ -16,8 +17,34 @@
         <a href="admin.html">Administration</a>
       </nav>
     </header>
-    <main>
+    <main id="main-content">
       <h1>Mitt konto</h1>
+      <p class="demo-note">Det här är ett demokonto. Använd påhittade uppgifter. Inget lösenord behövs.</p>
+      <p id="account-course" class="selected-course"></p>
+      <p id="account-message" class="message" role="status"></p>
+      <div class="form-layout">
+        <section class="panel" aria-labelledby="register-heading">
+          <h2 id="register-heading">Skapa demokonto</h2>
+          <form id="register-form">
+            <label for="register-name">Namn</label>
+            <input id="register-name" name="name" type="text" autocomplete="off" required>
+            <label for="register-email">E-post</label>
+            <input id="register-email" name="email" type="email" autocomplete="off" required>
+            <button type="submit">Skapa demokonto</button>
+          </form>
+        </section>
+        <section class="panel" aria-labelledby="login-heading">
+          <h2 id="login-heading">Logga in</h2>
+          <p>Använd e-postadressen för en av dina demokunder.</p>
+          <form id="login-form">
+            <label for="login-email">E-post</label>
+            <input id="login-email" name="email" type="email" autocomplete="off" required>
+            <button type="submit">Logga in i demo</button>
+          </form>
+        </section>
+      </div>
+      <!-- JavaScript preserves the selected course id in this link. -->
+      <a id="continue-booking-link" class="button" href="bokning.html" hidden>Fortsätt till bokning</a>
     </main>
   </body>
 </html>

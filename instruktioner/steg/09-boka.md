@@ -1,12 +1,15 @@
 # Skapa en bokning
 
-Gör en punkt i taget. Skriv JavaScript själv.
+Gör en punkt i taget. Skriv JavaScript själv. HTML och CSS är förberedda. [HTML-karta och engelska kodtermer](../HTML-KARTA.md).
 
-1. Skapa ett kundobjekt från ett giltigt formulär.
-2. Lägg till en bokning som kopplar kundens id till rätt kurs-id och studieform.
-3. Visa en bekräftelse med kurs, datum och studieform.
-4. Gör datan tillgänglig även på adminsidan. localStorage med JSON är ett möjligt sätt mellan sidbyten.
-5. Om du använder lagring: läs befintlig data före startdata och spara efter ändringar.
+1. Fortsätt i samma submit-handler för `#booking-form` som i steg 8. En handler är funktionen som körs när ett event inträffar. Skapa inte en andra handler som bokar samma kurs en gång till.
+2. Skapa eller uppdatera kundens object från den giltiga formen. Skapa en bokning som kopplar kund-id till rätt kurs-id och studieform.
+3. Fyll `#confirmation-name`, `#confirmation-course`, `#confirmation-date` och `#confirmation-study-mode` med den faktiska bokningens värden.
+4. Visa containern `#booking-confirmation` genom att sätta dess `hidden`-property till `false`. Visa också ett kort message i `#booking-message`. Stäng av `#booking-submit` efter lyckad bokning för att undvika oavsiktlig dubbelbokning med samma button.
+5. Gör data tillgänglig på administrationssidan. `localStorage` lagrar data i webbläsaren mellan sidbyten. `JSON` kan omvandla arrays till text och tillbaka.
+6. Om du använder lagring: läs befintlig data före startdata och spara efter ändringar.
+
+Confirmation-layouten är färdig i HTML. Du fyller den med JavaScript.
 
 ## Färdiga övningsvärden
 
@@ -23,6 +26,7 @@ Startbokningarna från steg 3 finns redan. Använd dessa andra kunder när du te
 | `faktureringsadress` | `Demogatan 3, 123 45 Exempelstad` | `Provvägen 4, 123 45 Exempelstad` |
 | `e-post` | `robin@example.com` | `sam@example.com` |
 | `mobilnummer` | `0700000002` | `0700000003` |
+
 | Boknings-id | Kund-id | Kurs-id | Studieform |
 | --- | --- | --- | --- |
 | `1003` | `103` | `1` | `Klassrum` |

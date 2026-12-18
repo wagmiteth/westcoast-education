@@ -1,12 +1,16 @@
 # Visa bokade kunder
 
-Gör en punkt i taget. Skriv JavaScript själv.
+Gör en punkt i taget. Skriv JavaScript själv. HTML och CSS är förberedda. [HTML-karta och engelska kodtermer](../HTML-KARTA.md).
 
-1. Låt administratören välja en kurs.
-2. Filtrera bokningarna på kurs-id.
-3. Hitta motsvarande kunder och visa deras namn och kontaktuppgifter.
-4. Visa ett tydligt meddelande för en kurs utan bokningar.
-5. Kontrollera både startdata och bokningar du själv skapat.
+1. Hitta select `#admin-course-select` på `admin.html`. Select är HTML-elementet där användaren väljer ett alternativ.
+2. Skapa ett `option` per kurs med JavaScript. Använd kurs-id som `value` och kursens titel som synlig text. Behåll det första tomma alternativet som redan finns.
+3. Lyssna på selects `change`-event. Det körs när användaren byter alternativ. Läs vald kurs med `value` och jämför id med rätt datatyp.
+4. Filtrera bokningarna på kurs-id och hitta motsvarande kunder.
+5. Töm containern `#attendee-list` inför varje ny visning. Den är en färdig `ul`. Skapa ett `li` per kund med JavaScript och visa namn och kontaktuppgifter med `textContent`.
+6. Använd `#attendee-message` när inget är valt eller när kursen saknar bokningar.
+7. Kontrollera både startdata och de bokningar du själv skapat.
+
+Select, list-container och CSS finns redan. Dina dynamiska options och list items skapas av JavaScript.
 
 ## Färdiga övningsvärden
 

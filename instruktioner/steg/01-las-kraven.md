@@ -1,10 +1,10 @@
 # Avgränsa arbetet
 
-Gör en punkt i taget. Skriv JavaScript själv.
+Gör en punkt i taget. Skriv JavaScript själv. HTML och CSS är förberedda. [HTML-karta och engelska kodtermer](../HTML-KARTA.md).
 
 1. Läs KRAV-OCH-KALLOR.md och sidan 3 i kravspecifikationen.
-2. Rita startsida, kursdetalj, registrering/inloggning, bokning och administration på papper.
-3. Skriv vilka uppgifter varje sida behöver visa.
+2. Följ flödet: startsida, course list, course details, account, booking och administration. De engelska orden beskriver delarna i appen.
+3. Läs [HTML-kartan](../HTML-KARTA.md). Där finns alla färdiga HTML-elements och deras id. Du skriver JavaScript, medan HTML och CSS redan är förberedda.
 
 ## Färdiga övningsvärden
 

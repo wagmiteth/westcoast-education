@@ -1,11 +1,12 @@
 # Gör sidan användbar
 
-Gör en punkt i taget. Skriv JavaScript själv.
+Gör en punkt i taget. Skriv JavaScript själv. HTML och CSS är förberedda. [HTML-karta och engelska kodtermer](../HTML-KARTA.md).
 
-1. Testa startsidan och alla formulär i smal mobilbredd och på stor skärm.
-2. Anpassa kort, navigation och formulär så att inget kapas eller kräver horisontell skrollning.
-3. Kontrollera bildbeskrivningar, synliga etiketter och fokus vid tangentbordsnavigation.
-4. Testa i Chrome och Safari.
+1. Testa startsidan och alla forms i smal mobilbredd och på stor skärm. HTML och responsive CSS är redan förberedda.
+2. Kontrollera att dynamiska course cards använder class `course-card` och ligger i rätt container med class `course-grid`.
+3. Kontrollera images `alt`-text, synliga labels och keyboard focus när du använder Tab.
+4. Testa i Chrome och Safari. Om layouten behöver ändras, ta hjälp med HTML/CSS. Du behöver inte skriva CSS för den här övningen.
+5. Rätta själv eventuell JavaScript som fyller fel element eller använder fel class.
 
 ## Färdiga övningsvärden
 
