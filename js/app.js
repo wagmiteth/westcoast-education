@@ -25,7 +25,7 @@ const kurser = [
     populär: false,
     aktuell: false
 },
-   {name: "UX-Design",
+   {name: "SQL",
     id:3,
     titel:`Databaser med SQL`,
     kursnummer:`WCE-103`,
@@ -79,3 +79,39 @@ if(courseList){
 
     }
 }
+
+// 05
+const popularCourses = document.querySelector("#popular-courses")
+const currentCourses = document.querySelector("#current-courses")
+
+function createCourseCard(kurs, container){
+        const card = document.createElement("article")
+        card.classList.add("course-card")
+        const image = document.createElement("img")
+        image.src = kurs.bildsökväg
+        image.alt = kurs.bildbeskrivning
+        const h3 = document.createElement("h3")
+        h3.textContent = kurs.titel
+        const a = document.createElement("a")
+        a.href = `kurs.html?id=${kurs.id}`
+        a.textContent = "Visa kurs"
+        container.appendChild(card)
+        card.appendChild(image)
+        card.appendChild(h3)
+        card.appendChild(a)
+}
+
+
+if (popularCourses && currentCourses) {
+
+    for (const kurs of kurser) {
+
+        if (kurs.populär) {
+            createCourseCard(kurs, popularCourses)
+        }
+
+        if (kurs.aktuell) {
+            createCourseCard(kurs, currentCourses)
+        }
+
+    }}
