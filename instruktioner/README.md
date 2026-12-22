@@ -55,14 +55,14 @@ Gå från vald kurs via demokontot till bokningen. Fyll i kunduppgifter och väl
 Lägg till en kurs i admin, öppna den i kursöversikten och boka den. Gå tillbaka till admin och kontrollera att kunden bara syns på rätt kurs.
 
 - [ ] [Lägg till kurser](steg/10-admin-formular.md)
-- [ ] [Visa bokade kunder](steg/11-admin-deltagare.md)
+- [x] [Visa bokade kunder](steg/11-admin-deltagare.md)
 
 ### Fredag 18 december
 
 Testa hela flödet på mobil och stor skärm. Börja med tom lagring och gå igenom [slutkontrollen](SLUTKONTROLL.md). Rätta fel innan du finslipar utseendet.
 
-- [ ] [Gör sidan användbar](steg/12-mobil-och-navigation.md)
-- [ ] [Testa allt tillsammans](steg/13-hela-flodet.md)
+- [x] [Gör sidan användbar](steg/12-mobil-och-navigation.md)
+- [x] [Testa allt tillsammans](steg/13-hela-flodet.md)
 
 ### Lördag 19 december
 

@@ -174,6 +174,7 @@ if (registerForm && loginForm) {
 
     registerForm.addEventListener("submit", function(event) {
         event.preventDefault()
+        registerForm.after(accountMessage, continueLink)
         continueLink.hidden = true
         const namn = document.querySelector("#register-name").value.trim()
         const epost = document.querySelector("#register-email").value.trim().toLowerCase()
@@ -202,6 +203,7 @@ if (registerForm && loginForm) {
 
     loginForm.addEventListener("submit", function(event) {
         event.preventDefault()
+        loginForm.after(accountMessage, continueLink)
         continueLink.hidden = true
         const epost = document.querySelector("#login-email").value.trim().toLowerCase()
         const kund = kunder.find(kund => kund.epost === epost)
@@ -343,8 +345,54 @@ if (courseForm) {
             bildbeskrivning: "Illustration av HTML och CSS"
         }
         kurser.push(nyKurs)
+        addCourseOption(nyKurs)
         localStorage.setItem("wceKurser", JSON.stringify(kurser))
         adminMessage.textContent = "Kursen har lagts till."
         courseForm.reset()
     })
+}
+
+// 11
+const courseSelect = document.querySelector("#admin-course-select")
+const attendeeList = document.querySelector("#attendee-list")
+const attendeeMessage = document.querySelector("#attendee-message")
+
+function addCourseOption(kurs) {
+    const option = document.createElement("option")
+    option.value = kurs.id
+    option.textContent = kurs.titel
+    courseSelect.appendChild(option)
+}
+
+function showAttendees() {
+    attendeeList.textContent = ""
+    attendeeMessage.textContent = ""
+
+    if (!courseSelect.value) {
+        attendeeMessage.textContent = "Välj en kurs för att se deltagarna."
+        return
+    }
+
+    const valtKursId = Number(courseSelect.value)
+    const kursBokningar = bokningar.filter(bokning => bokning.kursId === valtKursId)
+
+    if (kursBokningar.length === 0) {
+        attendeeMessage.textContent = "Inga kunder har bokat den här kursen ännu."
+        return
+    }
+
+    for (const bokning of kursBokningar) {
+        const kund = kunder.find(kund => kund.id === bokning.kundId)
+        const li = document.createElement("li")
+        li.textContent = `${kund.namn}, ${kund.epost}, ${kund.mobilnummer}`
+        attendeeList.appendChild(li)
+    }
+}
+
+if (courseSelect) {
+    for (const kurs of kurser) {
+        addCourseOption(kurs)
+    }
+    showAttendees()
+    courseSelect.addEventListener("change", showAttendees)
 }
